@@ -71,7 +71,7 @@ dependencies = [
     # Retry logic
     "tenacity>=9,<10",
     # Git operations
-    "gitpython>=3.1,<4",
+    "gitpython>=3.2.1,<4",
     # YAML parsing
     "pyyaml>=6.0,<7",
     # Vector search (LanceDB — pure Python wheel)
@@ -83,14 +83,14 @@ dependencies = [
     # Server
     "fastapi>=0.115,<1",
     "uvicorn[standard]>=0.32,<1",
-    "mcp>=1.0,<2",
+    "mcp>=1.30.0,<2",
     "apscheduler>=3.10,<4",
     "cryptography>=48.0.1,<49",
     # LLM providers (bundled — no extras needed)
     "anthropic>=0.40,<1",
     "openai>=1.50,<3",
     "google-genai>=1.0,<2",
-    "litellm>=1.84.0,<2",
+    "litellm>=1.101.3,<2",
 ]
 
 [project.optional-dependencies]
